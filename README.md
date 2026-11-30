@@ -1,5 +1,11 @@
 # mros2-esp32-qos
 
+> **This repository is archived.** The code now lives in forks of the upstream
+> mROS 2 repositories, with the upstream history kept and the changes split
+> into separate commits: https://github.com/WANG-Pei777/mros2-esp32
+> (submodules [embeddedRTPS](https://github.com/WANG-Pei777/embeddedRTPS) and
+> [mros2](https://github.com/WANG-Pei777/mros2), branch `qos`).
+
 Selectable ROS 2 QoS for mROS 2 on the ESP32-S3.
 
 mROS 2 runs an RTPS stack (embeddedRTPS) directly on the microcontroller and
